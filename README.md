@@ -119,7 +119,6 @@ The following modules and libraries are used by this plugin (useful for debuggin
 | [json](https://github.com/python/cpython/blob/main/Lib/json)            | [PSF](https://github.com/python/cpython/blob/main/LICENSE)                       |
 | [logging](https://github.com/python/cpython/blob/main/Lib/logging)      | [PSF](https://github.com/python/cpython/blob/main/LICENSE)                       |
 | [typing](https://github.com/python/cpython/blob/main/Lib/typing.py)     | [PSF](https://github.com/python/cpython/blob/main/LICENSE)                       |
-| [pytz](https://github.com/stub42/pytz)                                  | [MIT](https://github.com/stub42/pytz/blob/master/LICENSE.txt)                    |
 | [requests](https://github.com/psf/requests)                             | [Apache 2.0](https://github.com/psf/requests/blob/main/LICENSE)                  |
 | [uv_build](https://github.com/astral-sh/uv)                              | [MIT/Apache-2.0](https://github.com/astral-sh/uv/blob/main/LICENSE-MIT)          |
 | [tldextract](https://github.com/john-kurkowski/tldextract)              | [BSD 3-Clause](https://github.com/john-kurkowski/tldextract/blob/master/LICENSE) |

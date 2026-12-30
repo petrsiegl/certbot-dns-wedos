@@ -40,11 +40,10 @@ classifiers = [
     "Topic :: Utilities",
 ]
 dependencies = [
-    "certbot>=3.0.0",
-    "acme",
-    "requests",
-    "pytz",
-    "tldextract",
+    "acme>=5.11.0",
+    "certbot>=5.11.0",
+    "tldextract>=5.4.0",
+    "requests>=2.34.2",
 ]
 
 [project.optional-dependencies]

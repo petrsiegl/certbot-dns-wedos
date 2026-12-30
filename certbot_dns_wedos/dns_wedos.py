@@ -6,8 +6,8 @@ import logging
 from collections.abc import Callable
 from datetime import datetime
 from typing import Any
+from zoneinfo import ZoneInfo
 
-import pytz
 import requests
 import tldextract
 from certbot import errors
@@ -119,7 +119,7 @@ class WedosClient:
         return self._handler_wedos(response)
 
     def client_send(self, command: str, requirement: dict | None = None) -> dict:
-        time = datetime.now(pytz.timezone(TIMEZONE)).strftime('%H')
+        time = datetime.now(ZoneInfo(TIMEZONE)).strftime('%H')
         auth = self.username + self.password + time
         auth = hashlib.sha1(auth.encode('utf-8')).hexdigest()
 
