@@ -1,5 +1,7 @@
 # Certbot DNS plugin
-This plugin uses [certbot](https://github.com/certbot/certbot)'s [dns-01 challenge](https://letsencrypt.org/docs/challenge-types) to create and delete TXT records on a [Wedos](https://www.wedos.com) domain server, thanks to the API interface called [WAPI](https://kb.wedos.global/wapi/) provided by [Wedos](https://www.wedos.com). With this plugin, you can issue [wildcard](https://en.wikipedia.org/wiki/Wildcard_DNS_record) [SSL/TLS](https://letsencrypt.org/docs/faq/#does-let-s-encrypt-issue-wildcard-certificates) certificates. 
+This plugin uses [certbot](https://github.com/certbot/certbot)'s [dns-01 challenge](https://letsencrypt.org/docs/challenge-types) to create and delete TXT records on a [Wedos](https://www.wedos.com) domain server, thanks to the API interface called [WAPI](https://kb.wedos.global/wapi/) provided by [Wedos](https://www.wedos.com). With this plugin, you can issue [wildcard](https://en.wikipedia.org/wiki/Wildcard_DNS_record) [SSL/TLS](https://letsencrypt.org/docs/faq/#does-let-s-encrypt-issue-wildcard-certificates) certificates.
+
+> Fork of [clazzor/certbot-dns-wedos](https://github.com/clazzor/certbot-dns-wedos), published on PyPI as `petrsiegl-certbot-dns-wedos`. The Certbot plugin name (`dns-wedos`), CLI flags and credentials file format are unchanged, so it is a drop-in replacement.
 
 ## Installation
 ### Prerequisites
@@ -25,12 +27,12 @@ sudo snap connect certbot:plugin certbot-dns-wedos
 ---
 #### With pip
 ```bash
-sudo pip install certbot-dns-wedos
+sudo pip install petrsiegl-certbot-dns-wedos
 ```
 ---
 #### From source
 ```bash
-git clone https://github.com/clazzor/certbot-dns-wedos.git
+git clone https://github.com/petrsiegl/certbot-dns-wedos.git
 sudo pip install ./certbot-dns-wedos
 ```
 After installation, the cloned repository can be deleted.
@@ -119,5 +121,5 @@ The following modules and libraries are used by this plugin (useful for debuggin
 | [typing](https://github.com/python/cpython/blob/main/Lib/typing.py)     | [PSF](https://github.com/python/cpython/blob/main/LICENSE)                       |
 | [pytz](https://github.com/stub42/pytz)                                  | [MIT](https://github.com/stub42/pytz/blob/master/LICENSE.txt)                    |
 | [requests](https://github.com/psf/requests)                             | [Apache 2.0](https://github.com/psf/requests/blob/main/LICENSE)                  |
-| [setuptools](https://github.com/pypa/setuptools)                        | [MIT](https://github.com/pypa/setuptools/blob/main/LICENSE)                      |
+| [uv_build](https://github.com/astral-sh/uv)                              | [MIT/Apache-2.0](https://github.com/astral-sh/uv/blob/main/LICENSE-MIT)          |
 | [tldextract](https://github.com/john-kurkowski/tldextract)              | [BSD 3-Clause](https://github.com/john-kurkowski/tldextract/blob/master/LICENSE) |

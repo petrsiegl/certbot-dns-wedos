@@ -1,11 +1,7 @@
-[build-system]
-requires = ["setuptools", "wheel"]
-build-backend = "setuptools.build_meta"
-
 [project]
-name = "certbot-dns-wedos"
-version = "2.5"
-description = "Wedos DNS Authenticator plugin for Certbot"
+name = "petrsiegl-certbot-dns-wedos"
+version = "2.5.1"
+description = "Wedos DNS Authenticator plugin for Certbot (petrsiegl fork of clazzor/certbot-dns-wedos)"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "Apache-2.0"
@@ -13,13 +9,16 @@ license-files = ["LICENSE"]
 authors = [
     { name = "Clazzor" }
 ]
+maintainers = [
+    { name = "Petr Siegl", email = "research@petrsiegl.com" }
+]
 keywords = [
-    "certbot", 
-    "certbot-dns-plugin", 
-    "certificate", 
-    "letsencrypt", 
-    "wedos", 
-    "wapi", 
+    "certbot",
+    "certbot-dns-plugin",
+    "certificate",
+    "letsencrypt",
+    "wedos",
+    "wapi",
     "wildcard-certificates"
 ]
 classifiers = [
@@ -54,12 +53,19 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/clazzor/certbot-dns-wedos"
-Repository = "https://github.com/clazzor/certbot-dns-wedos"
-Issues = "https://github.com/clazzor/certbot-dns-wedos/issues"
+Homepage = "https://github.com/petrsiegl/certbot-dns-wedos"
+Repository = "https://github.com/petrsiegl/certbot-dns-wedos"
+Issues = "https://github.com/petrsiegl/certbot-dns-wedos/issues"
 
 [project.entry-points."certbot.plugins"]
 dns-wedos = "certbot_dns_wedos.dns_wedos:Authenticator"
 
-[tool.setuptools.packages.find]
-include = ["certbot_dns_wedos*"]
+[build-system]
+requires = ["uv_build>=0.8.14,<0.9.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+# Distribution name normalizes to petrsiegl_certbot_dns_wedos, but the
+# import package keeps the upstream name certbot_dns_wedos (flat layout).
+module-name = "certbot_dns_wedos"
+module-root = ""

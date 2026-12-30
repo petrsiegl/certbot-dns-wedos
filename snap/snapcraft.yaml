@@ -5,10 +5,10 @@ description: |
   This plugin uses the Certbot DNS-01 challenge to create and delete TXT
   records on the Wedos domain server using the Wedos API called the WAPI. 
   With this plugin, you can generate wildcard SSL certificates.
-website: https://github.com/clazzor/certbot-dns-wedos
-source-code: https://github.com/clazzor/certbot-dns-wedos
-issues: https://github.com/clazzor/certbot-dns-wedos/issues
-contact: https://github.com/clazzor
+website: https://github.com/petrsiegl/certbot-dns-wedos
+source-code: https://github.com/petrsiegl/certbot-dns-wedos
+issues: https://github.com/petrsiegl/certbot-dns-wedos/issues
+contact: https://github.com/petrsiegl
 license: Apache-2.0
 base: core24
 grade: stable

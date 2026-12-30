@@ -2,6 +2,7 @@ build
 *.egg-info
 dist
 *.snap
+.venv
 
 __pycache__
 *.pyc

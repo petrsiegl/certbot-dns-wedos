@@ -14,7 +14,8 @@ Basic file.ini example:
     dns_wedos_user=user@example.com
     dns_wedos_auth=examplepassword
 
-GitHub: https://github.com/clazzor/certbot-dns-wedos/
+GitHub: https://github.com/petrsiegl/certbot-dns-wedos/
+Fork of: https://github.com/clazzor/certbot-dns-wedos/
 """
 
 # Wedos API
